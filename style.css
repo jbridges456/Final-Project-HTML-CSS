@@ -1,0 +1,144 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f9f9f9;
+    color: #222;
+}
+
+/* Navigation */
+nav {
+    background: #d62828;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1em;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1em;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+button {
+    background: #222;
+    color: white;
+    border: none;
+    padding: 0.5em 1em;
+    cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+    background: url('pizza-bg.jpg') center/cover no-repeat;
+    text-align: center;
+    color: white;
+    padding: 4em 1em;
+}
+
+.hero .btn {
+    background: #f77f00;
+    color: white;
+    padding: 0.8em 1.2em;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* Menu Section */
+.menu {
+    padding: 2em;
+    text-align: center;
+}
+
+.menu-items {
+    display: flex;
+    gap: 1.5em;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.pizza-card {
+    background: white;
+    padding: 1em;
+    border-radius: 8px;
+    width: 250px;
+    text-align: center;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+}
+
+.pizza-card img {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+/* Order Form */
+.order {
+    padding: 2em;
+    background: #f4f4f4;
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+form input, form select {
+    padding: 0.5em;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form .btn {
+    background: #d62828;
+    color: white;
+    padding: 0.8em;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    background: #d62828;
+    color: white;
+    text-align: center;
+    padding: 1em;
+}
+
+/* Dark Mode */
+.dark-mode {
+    background: #121212;
+    color: #f1f1f1;
+}
+
+.dark-mode nav {
+    background: #222;
+}
+
+.dark-mode .hero {
+    background: #333;
+}
+
+.dark-mode .pizza-card {
+    background: #1e1e1e;
+}
+
+.dark-mode .order {
+    background: #1e1e1e;
+}
+
+.dark-mode footer {
+    background: #222;
+}

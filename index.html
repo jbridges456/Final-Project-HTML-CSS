@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Time</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <h1>🍕 Pizza Time</h1>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#order">Order</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button id="darkModeToggle">🌙 Dark Mode</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <h2>Fresh, Hot, and Delivered Fast!</h2>
+        <p>Order your favorite pizza in just a few clicks.</p>
+        <a href="#order" class="btn">Order Now</a>
+    </header>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <h2>Our Pizzas</h2>
+        <div class="menu-items">
+            <div class="pizza-card">
+                <img src="pepperoni.jpg" alt="Pepperoni Pizza">
+                <h3>Pepperoni Feast</h3>
+                <p>Classic tomato sauce, mozzarella, and plenty of pepperoni.</p>
+                <span>$12.99</span>
+            </div>
+            <div class="pizza-card">
+                <img src="margherita.jpg" alt="Margherita Pizza">
+                <h3>Margherita</h3>
+                <p>Fresh basil, mozzarella, and rich tomato sauce.</p>
+                <span>$10.99</span>
+            </div>
+            <div class="pizza-card">
+                <img src="bbqchicken.jpg" alt="BBQ Chicken Pizza">
+                <h3>BBQ Chicken</h3>
+                <p>Grilled chicken, BBQ sauce, onions, and cheese.</p>
+                <span>$13.99</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section id="order" class="order">
+        <h2>Place Your Order</h2>
+        <form>
+            <label for="pizza">Choose your pizza:</label>
+            <select id="pizza" name="pizza">
+                <option>Pepperoni Feast</option>
+                <option>Margherita</option>
+                <option>BBQ Chicken</option>
+            </select>
+
+            <label for="address">Delivery Address:</label>
+            <input type="text" id="address" name="address" placeholder="123 Pizza St" required>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567" required>
+
+            <button type="submit" class="btn">Submit Order</button>
+        </form>
+    </section>
+
+    <!-- Contact Section -->
+    <footer id="contact">
+        <p>&copy; 2025 Pizza Time. Fresh Pizza, Fast Delivery.</p>
+    </footer>
+
+    <!-- Dark Mode Script -->
+    <script>
+        const toggleBtn = document.getElementById('darkModeToggle');
+        toggleBtn.addEventListener('click', () => {
+            document.body.classList.toggle('dark-mode');
+        });
+    </script>
+</body>
+</html>
